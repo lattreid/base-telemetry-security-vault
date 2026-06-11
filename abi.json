@@ -1,0 +1,11 @@
+[
+  {"inputs":[],"stateMutability":"payable","type":"constructor"},
+  {"anonymous":false,"inputs":[{"indexed":true,"internalType":"address","name":"violator","type":"address"},{"indexed":false,"internalType":"uint256","name":"capturedFunds","type":"uint256"}],"name":"AnomalyDetected","type":"event"},
+  {"inputs":[],"name":"depositNodeMetrics","outputs":[],"stateMutability":"payable","type":"function"},
+  {"inputs":[],"name":"emergencySystemReset","outputs":[],"stateMutability":"nonpayable","type":"function"},
+  {"inputs":[{"internalType":"address","name":"","type":"address"}],"name":"nodeContributions","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
+  {"inputs":[],"name":"synchronizeRegistry","outputs":[],"stateMutability":"nonpayable","type":"function"},
+  {"inputs":[],"name":"totalDataPoints","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
+  {"inputs":[],"name":"viewMetricsState","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
+  {"stateMutability":"payable","type":"receive"}
+]
